@@ -1,0 +1,23 @@
+Desktop Mortys 2.0.3   /   Unofficial Windows community build
+
+The original Desktop Mortys code, modding SDK, examples and accompanying
+documentation are available under the MIT License in LICENSE.txt.
+
+This independent project is not affiliated with or endorsed by the
+original game creators, publishers or rights holders. Original game art,
+characters, music, trademarks and other game content belong to their
+respective owners. This package grants no rights to redistribute them.
+
+Source project supplied for this adaptation
+https://github.com/pocketmortys100years/PocketMortys2.0.3-Decompiled/releases/tag/2.0.3
+
+Community multiplayer service
+https://github.com/Project-Pocket-Mortys
+Service operation and account availability are outside this build.
+
+Runtime and tooling
+Unity 2022.3.62f1, Mono scripting backend, Windows x64.
+MoonSharp Lua interpreter. See MoonSharp-LICENSE.txt in the archive
+or Mods/MoonSharp-LICENSE.txt after installation.
+Windows setup was built with Inno Setup by Jordan Russell and Martijn Laan.
+https://jrsoftware.org/isinfo.php

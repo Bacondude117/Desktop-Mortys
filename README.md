@@ -1,5 +1,7 @@
 DESKTOP MORTYS   /   2.0.3                                    WINDOWS x64
 ========================================================================
+[**Download Desktop Mortys 2.0.3 for Windows x64**](https://github.com/Bacondude117/Desktop-Mortys/releases/tag/v2.0.3)
+
 An unofficial community desktop adaptation. Campaign works offline.
 Multiplayer relies on a separate community service.
 
@@ -46,7 +48,8 @@ If a connection fails, keep your account file and try again later.
 
 # 04    MODDING
 
-Open Modding.html in this ZIP or choose Modding guide in Start. The Start
+Read the [Lua guide](Mods/README.md) and [C# SDK guide](Mods/SDK/README.md).
+Open Modding.html in the release ZIP or choose Modding guide in Start. The Start
 menu also has a Mods folder shortcut. All examples are optional. Lua is
 campaign-only. DLLs run with your Windows permissions and use a separate
 campaign profile. Restart the game after loading DLLs to use Multiplayer.
@@ -73,4 +76,9 @@ Windows Settings > Apps > Installed apps > Desktop Mortys removes the game.
 Saves, preferences, sample Lua files and user-added mods can remain. Keep
 your own projects outside the bundled SDK, which updates can replace.
 
-See NOTICES.txt for credits and third-party information.
+# 07    LICENSE AND CREDITS
+
+The [MIT License](LICENSE) covers original Desktop Mortys contributions,
+including the modding SDK, example scripts and accompanying documentation.
+Pre-existing game code, artwork, music, trademarks and third-party components
+are excluded. See [notices](NOTICES.txt) for credits and component terms.
