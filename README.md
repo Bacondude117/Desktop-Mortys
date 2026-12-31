@@ -3,7 +3,7 @@ DESKTOP MORTYS   /   2.0.3                                    WINDOWS x64
 An unofficial community desktop adaptation. Campaign works offline.
 Multiplayer relies on a separate community service.
 
-01    INSTALL AND PLAY
+# 01    INSTALL AND PLAY
 
 Extract the ZIP. Run DesktopMortys-2.0.3-Setup-x64.exe and choose a new
 folder. Use a 64-bit Windows 10 or 11 PC with about 3 GB free for the game,
@@ -15,7 +15,7 @@ against SHA256SUMS.txt using PowerShell in the extracted folder.
 
   Get-FileHash .\DesktopMortys-2.0.3-Setup-x64.exe -Algorithm SHA256
 
-02    CONTROLS
+# 02    CONTROLS
 
   Move                   WASD or arrow keys
   Interact / advance     E, Space or Enter
@@ -32,7 +32,7 @@ window to your preferred display before selecting Use native, including
 for ultrawide. Confirm within 15 seconds or the display settings revert.
 Try disabling 2x walking sprites to reduce graphics memory use.
 
-03    CHOOSE A MODE
+# 03    CHOOSE A MODE
 
 Campaign uses local saves. Blips and Chitz machines offer free plays.
 Coupon avatars, attack changes and boot camp speedups require no payment.
@@ -44,14 +44,14 @@ depend on the server. This older client may show substitute art or text
 for newer content. Some battles and interactions may differ from mobile.
 If a connection fails, keep your account file and try again later.
 
-04    MODDING
+# 04    MODDING
 
 Open Modding.html in this ZIP or choose Modding guide in Start. The Start
 menu also has a Mods folder shortcut. All examples are optional. Lua is
 campaign-only. DLLs run with your Windows permissions and use a separate
 campaign profile. Restart the game after loading DLLs to use Multiplayer.
 
-05    SAVE BACKUPS AND SUPPORT
+# 05    SAVE BACKUPS AND SUPPORT
 
 Close the game before copying or restoring files. Paste this into the
 File Explorer address bar and back up the entire folder privately.
@@ -65,7 +65,7 @@ and remove account details and personal paths before sharing excerpts.
 
   %USERPROFILE%\AppData\LocalLow\Pocket Mortys Offline\Desktop Mortys
 
-06    UPDATE OR REMOVE
+# 06    UPDATE OR REMOVE
 
 Back up saves and custom mods. Close the game before updating. Install
 over the same installed version to repair it. Keep a portable copy separate.
