@@ -1,84 +1,112 @@
-DESKTOP MORTYS   /   2.0.3                                    WINDOWS x64
-========================================================================
-[**Download Desktop Mortys 2.0.3 for Windows x64**](https://github.com/Bacondude117/Desktop-Mortys/releases/tag/v2.0.3)
+<h1 align="center">Desktop Mortys</h1>
 
-An unofficial community desktop adaptation. Campaign works offline.
-Multiplayer relies on a separate community service.
+<p align="center">
+  An unofficial Windows adaptation of Pocket Mortys.<br>
+  Play the campaign offline, battle other players on community servers, or build your own mods.
+</p>
 
-# 01    INSTALL AND PLAY
+<p align="center">
+  <a href="https://github.com/Bacondude117/Desktop-Mortys/releases/download/v2.0.3/DesktopMortys-2.0.3-Windows-x64.zip"><img src="docs/download.svg" width="440" alt="Download Desktop Mortys 2.0.3 for Windows x64 (ZIP, 147 MB)"></a>
+</p>
 
-Extract the ZIP. Run DesktopMortys-2.0.3-Setup-x64.exe and choose a new
-folder. Use a 64-bit Windows 10 or 11 PC with about 3 GB free for the game,
-plus room for the download and extraction. The default install is per user.
+<p align="center">
+  <a href="https://github.com/Bacondude117/Desktop-Mortys/releases/download/v2.0.3/DesktopMortys-2.0.3-Setup-x64.exe">Installer only</a> ·
+  <a href="https://github.com/Bacondude117/Desktop-Mortys/releases/tag/v2.0.3">Release notes</a> ·
+  <a href="https://github.com/Bacondude117/Desktop-Mortys/releases/download/v2.0.3/DesktopMortys-2.0.3-Windows-x64.zip.sha256">SHA-256 checksum</a>
+</p>
 
-Open Desktop Mortys in Start. A desktop shortcut is optional. The installer
-is unsigned. Only run a copy from a source you trust. Check the installer
-against SHA256SUMS.txt using PowerShell in the extracted folder.
+<p align="center">
+  <a href="docs/title.png"><img src="docs/title.png" width="49%" alt="Desktop Mortys title screen with Campaign and Multiplayer options"></a>
+  <a href="docs/citadel.png"><img src="docs/citadel.png" width="49%" alt="Rick leading three Mortys across the Citadel bridge"></a><br>
+  <a href="docs/battle.png"><img src="docs/battle.png" width="49%" alt="Choosing an attack against a level 47 Sun Morty"></a>
+  <a href="docs/spaceship.png"><img src="docs/spaceship.png" width="49%" alt="Morty stepping through a green portal on the spaceship map"></a>
+</p>
 
-  Get-FileHash .\DesktopMortys-2.0.3-Setup-x64.exe -Algorithm SHA256
+## Start playing
 
-# 02    CONTROLS
+You'll need **Windows 10 or 11 (64-bit)** and about **3 GB** of free space, plus room to download and extract the ZIP.
 
-  Move                   WASD or arrow keys
-  Interact / advance     E, Space or Enter
-  Menus and attacks      Left click
-  Back where available   Escape or Backspace
-  Desktop settings       F10 or the title screen gear
+1. [Download the Windows ZIP](https://github.com/Bacondude117/Desktop-Mortys/releases/download/v2.0.3/DesktopMortys-2.0.3-Windows-x64.zip) and extract it.
+2. Run `DesktopMortys-2.0.3-Setup-x64.exe`. Choose a new folder for your first installation.
+3. Open **Desktop Mortys** from Start or the optional desktop shortcut.
 
-Use Keyboard to rebind actions. Selecting a key already in use swaps the
-bindings. Choose Apply to save. If F10 is unavailable, finish the current
-dialogue or battle and return to the world.
+The ZIP includes the installer, a player guide and an offline modding reference. The installer is unsigned. Only run a copy from a source you trust.
 
-Display supports windowed, borderless and exclusive fullscreen. Move the
-window to your preferred display before selecting Use native, including
-for ultrawide. Confirm within 15 seconds or the display settings revert.
-Try disabling 2x walking sprites to reduce graphics memory use.
+<details>
+<summary>Verify the installer before you run it</summary>
 
-# 03    CHOOSE A MODE
+Open PowerShell in the extracted folder and run the following command. Compare the result with the installer entry in `SHA256SUMS.txt`.
 
-Campaign uses local saves. Blips and Chitz machines offer free plays.
-Coupon avatars, attack changes and boot camp speedups require no payment.
-Regular item prices and story unlocks still apply. There is no cloud sync.
+```powershell
+Get-FileHash .\DesktopMortys-2.0.3-Setup-x64.exe -Algorithm SHA256
+```
 
-Multiplayer connects to Project Pocket Mortys. Choose an avatar and public
-name the first time. Service availability, account limits and progression
-depend on the server. This older client may show substitute art or text
-for newer content. Some battles and interactions may differ from mobile.
-If a connection fails, keep your account file and try again later.
+</details>
 
-# 04    MODDING
+## Controls and display
 
-Read the [Lua guide](Mods/README.md) and [C# SDK guide](Mods/SDK/README.md).
-Open Modding.html in the release ZIP or choose Modding guide in Start. The Start
-menu also has a Mods folder shortcut. All examples are optional. Lua is
-campaign-only. DLLs run with your Windows permissions and use a separate
-campaign profile. Restart the game after loading DLLs to use Multiplayer.
+| Action | Default controls |
+| --- | --- |
+| Move | WASD or arrow keys |
+| Interact or advance dialogue | E, Space or Enter |
+| Choose menus and attacks | Left click |
+| Go back where supported | Escape or Backspace |
+| Open desktop settings | F10 or the title screen gear |
 
-# 05    SAVE BACKUPS AND SUPPORT
+**Rebind keys** in Settings → Keyboard. Choosing a key already in use swaps the bindings. Select **Apply** to save. If F10 is unavailable during dialogue or battle, return to the world first.
 
-Close the game before copying or restoring files. Paste this into the
-File Explorer address bar and back up the entire folder privately.
+**Set up your display** in Settings → Display. Choose windowed, borderless or exclusive fullscreen. For native ultrawide, move the window onto your preferred monitor and select **Use native**. Confirm within 15 seconds or the display settings revert. Turning off **2× walking sprites** reduces graphics memory use.
 
-  %USERPROFILE%\AppData\LocalLow\Pocket Mortys Offline\Pocket Mortys
+## Choose a mode
 
-Keep multiplayer.dat and its backups private. They contain your login.
-Never share saves or include them in a mod. For a bug report, include the
-version, display mode, active mods and steps to reproduce. Review Player.log
-and remove account details and personal paths before sharing excerpts.
+**Campaign** works offline and saves locally. Blips and Chitz plays, coupon avatars, attack changes and boot camp speedups are free. Regular item prices and story unlocks still apply. There is no cloud sync.
 
-  %USERPROFILE%\AppData\LocalLow\Pocket Mortys Offline\Desktop Mortys
+**Multiplayer** connects to [Project Pocket Mortys](https://github.com/Project-Pocket-Mortys). Pick an avatar and public name on your first visit. The community server manages accounts and progression. This client may show substitute art or text for newer content, and some battles or interactions may differ from mobile. If a connection fails, keep your account file and try again later.
 
-# 06    UPDATE OR REMOVE
+## Campaign mods
 
-Back up saves and custom mods. Close the game before updating. Install
-over the same installed version to repair it. Keep a portable copy separate.
-Windows Settings > Apps > Installed apps > Desktop Mortys removes the game.
-Saves, preferences, sample Lua files and user-added mods can remain. Keep
-your own projects outside the bundled SDK, which updates can replace.
+Open **Desktop Mortys → Mods folder** from Start. For a first experiment, open the title screen gear, choose **Mods → Refresh** and enable **Quick Steps**. Enter Campaign to try faster movement.
 
-# 07    LICENSE AND CREDITS
+- [Lua guide and hook reference](Mods/README.md) · Change movement, rewards and item prices. Use **Reload Lua** in Campaign to test edits.
+- [C# SDK and example plugin](Mods/SDK/README.md) · Add species and dimensions. The installed SDK includes the compiled example.
 
-The [MIT License](LICENSE) covers original Desktop Mortys contributions,
-including the modding SDK, example scripts and accompanying documentation.
-Pre-existing game code, artwork, music, trademarks and third-party components
-are excluded. See [notices](NOTICES.txt) for credits and component terms.
+Mods are disabled in Multiplayer. DLL plugins run with your Windows permissions and use a separate campaign save. Only load trusted plugins. Restart the game after loading DLLs to return to Multiplayer.
+
+## Saves and support
+
+**Keep `multiplayer.dat` and its backups private.** They contain your player login. Never share save files or bundle them with a mod.
+
+<details>
+<summary>Back up or restore progress</summary>
+
+Close the game. Paste the path below into File Explorer and copy the entire folder to a private location. Keep the game closed when restoring files.
+
+```text
+%USERPROFILE%\AppData\LocalLow\Pocket Mortys Offline\Pocket Mortys
+```
+
+</details>
+
+<details>
+<summary>Update, repair or uninstall</summary>
+
+Back up saves and custom mods, then close the game. Install over the existing installation to update or repair it. Keep any portable copy separate.
+
+To uninstall, open **Windows Settings → Apps → Installed apps → Desktop Mortys**. Saves, preferences, sample Lua files and custom mods may remain. Keep your own projects outside the bundled SDK folder because updates can replace it.
+
+</details>
+
+<details>
+<summary>Report a bug</summary>
+
+Include the version, display mode, active mods and steps to reproduce the issue. If you share excerpts from `Player.log`, remove personal paths and account details first. Find the log here.
+
+```text
+%USERPROFILE%\AppData\LocalLow\Pocket Mortys Offline\Desktop Mortys
+```
+
+</details>
+
+## License and credits
+
+The [MIT License](LICENSE) covers original Desktop Mortys contributions, including the modding SDK, examples and accompanying documentation. Pre-existing game code, artwork, music, trademarks and third-party components are excluded. See [notices](NOTICES.txt) for credits and component terms.
